@@ -215,3 +215,4 @@ checked_at_utc,status,detail,response_ms
 2026-12-25 06:29,down,ConnectTimeout,30263
 2026-12-25 15:45,down,ConnectTimeout,30242
 2026-12-25 21:21,down,ConnectTimeout,30918
+2026-12-26 05:58,up,HTTP 200,1235
