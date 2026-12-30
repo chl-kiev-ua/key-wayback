@@ -19638,3 +19638,40 @@ date_utc,url,status,wayback_url,detail
 2026-12-29,https://key.chl.kiev.ua/persons/profiles/fomin-ie/,success,https://web.archive.org/web/20261229125745/https://key.chl.kiev.ua/persons/profiles/fomin-ie/,
 2026-12-29,https://key.chl.kiev.ua/persons/profiles/kulakovskyi-v/,success,https://web.archive.org/web/20261229125719/https://key.chl.kiev.ua/persons/profiles/kulakovskyi-v/,
 2026-12-29,https://key.chl.kiev.ua/persons/profiles/voronyi-m/,success,https://web.archive.org/web/20261229125742/https://key.chl.kiev.ua/persons/profiles/voronyi-m/,
+2026-12-30,https://key.chl.kiev.ua/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7fed525611f0>, 'Connection to web.archive.org timed out. (connect timeout=60)'))"
+2026-12-30,https://key.chl.kiev.ua/search/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7fed525618e0>, 'Connection to web.archive.org timed out. (connect timeout=60)'))"
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/kaminchuk-a/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by NewConnectionError(""HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused""))"
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/iakovliev-iu/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7fed52560a70>, 'Connection to web.archive.org timed out. (connect timeout=60)'))"
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/chaikovskyi-b/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7fed525626c0>, 'Connection to web.archive.org timed out. (connect timeout=60)'))"
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/lindhren-a/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7fed52563050>, 'Connection to web.archive.org timed out. (connect timeout=60)'))"
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/solonevskyi-r/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by NewConnectionError(""HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused""))"
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/kolomiiets-t/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7fed52562b10>, 'Connection to web.archive.org timed out. (connect timeout=60)'))"
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/skovoroda-h/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7fed52562180>, 'Connection to web.archive.org timed out. (connect timeout=60)'))"
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/liudkevych-m/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by NewConnectionError(""HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused""))"
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/kerekesh-iu/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by NewConnectionError(""HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused""))"
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/vynnychenko-v/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7fed52561790>, 'Connection to web.archive.org timed out. (connect timeout=60)'))"
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/vele-syk-p/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by NewConnectionError(""HTTPSConnection(host='web.archive.org', port=443): Failed to establish a new connection: [Errno 111] Connection refused""))"
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/nevytska-i/,error,,"HTTPSConnectionPool(host='web.archive.org', port=443): Max retries exceeded with url: /save (Caused by ConnectTimeoutError(<HTTPSConnection(host='web.archive.org', port=443) at 0x7fed52562270>, 'Connection to web.archive.org timed out. (connect timeout=60)'))"
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/shchoholiv-ia/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/krat-a/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/salai-b/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/bilak-s/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/ambrosii-p/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/panchenko-v/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/zalten-f/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/franko-i/,success,https://web.archive.org/web/20261230072326/https://key.chl.kiev.ua/persons/profiles/franko-i/,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/meleshchenko-v/,success,https://web.archive.org/web/20261230072338/https://key.chl.kiev.ua/persons/profiles/meleshchenko-v/,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/demian-l/,error,,error:job-failed
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/tsilyi-v/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/honcharuk-ia/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/mostovyi-p/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/slaboshpytskyi-m/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/osadchuk-p/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/mykhailovskyi-v/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/storozhenko-o/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/rylskyi-m/,error,,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/shyia-n-a/,success,https://web.archive.org/web/20261230072505/https://key.chl.kiev.ua/persons/profiles/shyia-n-a/,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/brasiuk-h/,success,https://web.archive.org/web/20261230072525/https://key.chl.kiev.ua/persons/profiles/brasiuk-h/,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/miastkivskyi-a/,success,https://web.archive.org/web/20261230072611/https://key.chl.kiev.ua/persons/profiles/miastkivskyi-a/,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/vovchok-m/,success,https://web.archive.org/web/20261230072536/https://key.chl.kiev.ua/persons/profiles/vovchok-m/,
+2026-12-30,https://key.chl.kiev.ua/persons/profiles/iaroshynska-ie/,success,https://web.archive.org/web/20261230072718/https://key.chl.kiev.ua/persons/profiles/iaroshynska-ie/,
