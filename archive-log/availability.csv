@@ -230,3 +230,4 @@ checked_at_utc,status,detail,response_ms
 2026-12-30 06:36,up,HTTP 200,1457
 2026-12-30 16:10,up,HTTP 200,1138
 2026-12-30 22:08,up,HTTP 200,1202
+2026-12-31 06:29,down,ConnectTimeout,30918
